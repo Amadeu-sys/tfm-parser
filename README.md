@@ -1,21 +1,23 @@
 # TFM Parser
 
-## Servidor
+Transformice SWF parser in Rust.
 
-```powershell
+## Run the server
+
+```sh
 cargo run --release -- serve
 ```
 
-Abre [las claves](http://127.0.0.1:8091/get_keys) o [descarga el SWF](http://127.0.0.1:8091/game.swf).
+View the [keys](http://127.0.0.1:8091/get_keys) or download the [SWF](http://127.0.0.1:8091/game.swf).
 
-## Sacar claves de un SWF local
+## Extract keys from a local SWF
 
-```powershell
-cargo run --release -- juego.swf --keys-file keys.json
+```sh
+cargo run --release -- game.swf --keys-file keys.json
 ```
 
-Si tienes el contenedor `Transformice.swf`, extrae primero `juego.swf`:
+If you have the `Transformice.swf` container, unpack it first.
 
-```powershell
-cargo run --release -- Transformice.swf --unpack juego.swf
+```sh
+cargo run --release -- Transformice.swf --unpack game.swf
 ```
